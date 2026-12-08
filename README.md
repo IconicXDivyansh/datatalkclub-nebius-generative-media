@@ -34,6 +34,7 @@
 | Slack channel | [#course-ai-mediagen](https://app.slack.com/client/T01ATQK62F8/C0CEG1BUDKL) |
 | FAQ | [FAQ document](https://datatalks.club/faq/production-ai-agents-generative-media.html) |
 | GPU credits | [Nebius AI Builder Program](https://dev.nebius.com/builders) |
+| Homework 1 | [GPU Media Worker write-up](homework1.md) |
 
 > How do you build a production AI system when an agent can launch expensive, slow, failure-prone GPU workloads that produce large media artifacts?
 
